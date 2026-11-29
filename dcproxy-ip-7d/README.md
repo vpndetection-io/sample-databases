@@ -33,7 +33,7 @@ Datacenter-hosted proxy IPs seen in the last 7 days, with provider attribution.
 | `first_seen` | `date` | First time within this window this IP was seen as a datacenter proxy address. | `2026-11-17` |
 | `last_seen` | `date` | Last time within this window this IP was seen as a datacenter proxy address. | `2026-11-23` |
 | `hits` | `integer` | Sightings within this window: one per time it was seen as an exit, or one a day as an address of a proxy server or of a proxy company's own range. | `12` |
-| `hits_days_pct` | `float` | Percent of days within this window on which this IP was seen as a datacenter proxy address. | `71` |
+| `hits_days_pct` | `float` | The highest share of this window's days, in percent, on which any one provider saw this IP. | `71` |
 | `providers_num` | `integer` | Number of distinct providers attributing this IP within this window. | `1` |
 
 ### MMDB (`mmdb`)
@@ -46,7 +46,7 @@ Each record is looked up by IP address and holds:
 | `first_seen` | `date` | First time within this window this IP was seen as a datacenter proxy address. | `2026-11-17` |
 | `last_seen` | `date` | Last time within this window this IP was seen as a datacenter proxy address. | `2026-11-23` |
 | `hits` | `integer` | Sightings within this window: one per time it was seen as an exit, or one a day as an address of a proxy server or of a proxy company's own range. | `12` |
-| `hits_days_pct` | `float` | Percent of days within this window on which this IP was seen as a datacenter proxy address. | `71` |
+| `hits_days_pct` | `float` | The highest share of this window's days, in percent, on which any one provider saw this IP. | `71` |
 | `providers_num` | `integer` | Number of distinct providers attributing this IP within this window. | `1` |
 
 ## The full database

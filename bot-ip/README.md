@@ -7,8 +7,8 @@ IP ranges bots use, from search and AI crawlers to monitors, scanners and webhoo
 | ID | `bot_ip_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 41,660 entries, 331 KB as CSV and 781 KB as MMDB, on 2026-11-21 |
-| This sample | 100 rows from the 2026-11-21 build |
+| Full database | 40,722 entries, 347 KB as CSV and 988 KB as MMDB, on 2026-11-28 |
+| This sample | 100 rows from the 2026-11-28 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://vpndetection.io/contact?purpose=evaluation&subject=Bot+IP+Database+evaluation&products=Bot+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=bot-ip) |
 | Docs | [docs.vpndetection.io/database/bot-ip/bot-ip](https://docs.vpndetection.io/database/bot-ip/bot-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=bot-ip) |
 
@@ -28,16 +28,16 @@ For letting a verified crawler through bot rules by the operator that vouches fo
 
 | Name | Type | Description | Example |
 | --- | --- | --- | --- |
-| `start_ip` | `ipaddress` | Start IP of the IP range. | `1.14.182.182` |
-| `end_ip` | `ipaddress` | End IP of the IP range. | `1.14.182.182` |
-| `provider` | `string` | The bot operator's ID in the bot_provider catalog, or for an unverified range the operator its claim named, empty where no operator is known. | `amazon` |
-| `agents` | `string` | The bots the range serves, or for an unverified one the bots it claimed to be, as their user agents name them, joined by \|. | `Amzn-User` |
-| `categories` | `string` | What those bots do, joined by \|, empty where unknown. | `ai_assistant` |
+| `start_ip` | `ipaddress` | Start IP of the IP range. | `1.12.70.96` |
+| `end_ip` | `ipaddress` | End IP of the IP range. | `1.12.70.96` |
+| `provider` | `string` | The bot operator's ID in the bot_provider catalog, or for an unverified range the operator its claim named, empty where no operator is known. | `uptimerobot` |
+| `agents` | `string` | The bots the range serves, or for an unverified one the bots it claimed to be, as their user agents name them, joined by \|. | `UptimeRobot` |
+| `categories` | `string` | What those bots do, joined by \|, empty where unknown. | `monitoring` |
 | `identity` | `string` | How we know the range is a bot's. | `undeclared` |
 | `verified_by` | `string` | How a verified range verified, empty for any other identity. | `list` |
-| `confidence` | `string` | How sure we are the range is what the row says: high, medium or low. | `medium` |
-| `first_seen` | `date` | The first day the range was seen as such. | `2026-11-14` |
-| `last_seen` | `date` | The last day the range was seen as such. | `2026-11-19` |
+| `confidence` | `string` | How sure we are the range is what the row says: high, medium or low. | `high` |
+| `first_seen` | `date` | The first day the range was seen as such. | `2026-11-21` |
+| `last_seen` | `date` | The last day the range was seen as such. | `2026-11-23` |
 
 `categories` is one of:
 
@@ -82,14 +82,14 @@ Each record is looked up by IP address and holds:
 
 | Name | Type | Description | Example |
 | --- | --- | --- | --- |
-| `provider` | `string` | The bot operator's ID in the bot_provider catalog, or for an unverified range the operator its claim named, empty where no operator is known. | `amazon` |
-| `agents` | `string` | The bots the range serves, or for an unverified one the bots it claimed to be, as their user agents name them, joined by \|. | `Amzn-User` |
-| `categories` | `string` | What those bots do, joined by \|, empty where unknown. | `ai_assistant` |
+| `provider` | `string` | The bot operator's ID in the bot_provider catalog, or for an unverified range the operator its claim named, empty where no operator is known. | `uptimerobot` |
+| `agents` | `string` | The bots the range serves, or for an unverified one the bots it claimed to be, as their user agents name them, joined by \|. | `UptimeRobot` |
+| `categories` | `string` | What those bots do, joined by \|, empty where unknown. | `monitoring` |
 | `identity` | `string` | How we know the range is a bot's. | `undeclared` |
 | `verified_by` | `string` | How a verified range verified, empty for any other identity. | `list` |
-| `confidence` | `string` | How sure we are the range is what the row says: high, medium or low. | `medium` |
-| `first_seen` | `date` | The first day the range was seen as such. | `2026-11-14` |
-| `last_seen` | `date` | The last day the range was seen as such. | `2026-11-19` |
+| `confidence` | `string` | How sure we are the range is what the row says: high, medium or low. | `high` |
+| `first_seen` | `date` | The first day the range was seen as such. | `2026-11-21` |
+| `last_seen` | `date` | The last day the range was seen as such. | `2026-11-23` |
 
 ## The full database
 

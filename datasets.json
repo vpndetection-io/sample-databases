@@ -1575,7 +1575,7 @@
             "docs": "https://docs.vpndetection.io/database/bot-ip/bot-ip",
             "page": "https://vpndetection.io/databases/bot-ip",
             "sample": {
-                "cut": "2026-11-21",
+                "cut": "2026-11-28",
                 "rows": 100,
                 "files": {
                     "csv": "bot-ip/bot_ip_v1.sample.csv",
@@ -1584,10 +1584,10 @@
                 }
             },
             "database": {
-                "entries": 41660,
+                "entries": 40722,
                 "size": {
-                    "csvgz": 339372,
-                    "mmdb": 799683
+                    "csvgz": 355262,
+                    "mmdb": 1011428
                 }
             },
             "columns": {

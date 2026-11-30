@@ -423,7 +423,7 @@
             "docs": "https://docs.vpndetection.io/database/dcproxy-ip/dcproxy-ip-1d",
             "page": "https://vpndetection.io/databases/datacenter-proxy-ip",
             "sample": {
-                "cut": "2026-11-24",
+                "cut": "2026-11-30",
                 "rows": 100,
                 "files": {
                     "csv": "dcproxy-ip-1d/dcproxy_ip_1d_v1.sample.csv",
@@ -432,10 +432,10 @@
                 }
             },
             "database": {
-                "entries": 714798,
+                "entries": 726712,
                 "size": {
-                    "csvgz": 2054127,
-                    "mmdb": 703288
+                    "csvgz": 2083733,
+                    "mmdb": 724736
                 }
             },
             "columns": {
@@ -462,7 +462,7 @@
                     },
                     {
                         "name": "hits_days_pct",
-                        "type": "float"
+                        "type": "integer"
                     },
                     {
                         "name": "providers_num",
@@ -488,7 +488,7 @@
                     },
                     {
                         "name": "hits_days_pct",
-                        "type": "float"
+                        "type": "integer"
                     },
                     {
                         "name": "providers_num",
@@ -511,7 +511,7 @@
             "docs": "https://docs.vpndetection.io/database/dcproxy-ip/dcproxy-ip-7d",
             "page": "https://vpndetection.io/databases/datacenter-proxy-ip",
             "sample": {
-                "cut": "2026-11-24",
+                "cut": "2026-11-30",
                 "rows": 100,
                 "files": {
                     "csv": "dcproxy-ip-7d/dcproxy_ip_7d_v1.sample.csv",
@@ -520,10 +520,10 @@
                 }
             },
             "database": {
-                "entries": 844183,
+                "entries": 822632,
                 "size": {
-                    "csvgz": 2840409,
-                    "mmdb": 2653070
+                    "csvgz": 2769445,
+                    "mmdb": 2642288
                 }
             },
             "columns": {
@@ -550,7 +550,7 @@
                     },
                     {
                         "name": "hits_days_pct",
-                        "type": "float"
+                        "type": "integer"
                     },
                     {
                         "name": "providers_num",
@@ -576,7 +576,7 @@
                     },
                     {
                         "name": "hits_days_pct",
-                        "type": "float"
+                        "type": "integer"
                     },
                     {
                         "name": "providers_num",
@@ -599,7 +599,7 @@
             "docs": "https://docs.vpndetection.io/database/dcproxy-ip/dcproxy-ip-14d",
             "page": "https://vpndetection.io/databases/datacenter-proxy-ip",
             "sample": {
-                "cut": "2026-11-24",
+                "cut": "2026-11-30",
                 "rows": 100,
                 "files": {
                     "csv": "dcproxy-ip-14d/dcproxy_ip_14d_v1.sample.csv",
@@ -608,10 +608,10 @@
                 }
             },
             "database": {
-                "entries": 915081,
+                "entries": 935807,
                 "size": {
-                    "csvgz": 3378647,
-                    "mmdb": 4314942
+                    "csvgz": 3470171,
+                    "mmdb": 4511499
                 }
             },
             "columns": {
@@ -638,7 +638,7 @@
                     },
                     {
                         "name": "hits_days_pct",
-                        "type": "float"
+                        "type": "integer"
                     },
                     {
                         "name": "providers_num",
@@ -664,7 +664,7 @@
                     },
                     {
                         "name": "hits_days_pct",
-                        "type": "float"
+                        "type": "integer"
                     },
                     {
                         "name": "providers_num",
@@ -687,7 +687,7 @@
             "docs": "https://docs.vpndetection.io/database/dcproxy-ip/dcproxy-ip-30d",
             "page": "https://vpndetection.io/databases/datacenter-proxy-ip",
             "sample": {
-                "cut": "2026-11-24",
+                "cut": "2026-11-30",
                 "rows": 100,
                 "files": {
                     "csv": "dcproxy-ip-30d/dcproxy_ip_30d_v1.sample.csv",
@@ -696,10 +696,10 @@
                 }
             },
             "database": {
-                "entries": 1148649,
+                "entries": 1130272,
                 "size": {
-                    "csvgz": 5210213,
-                    "mmdb": 8449414
+                    "csvgz": 4897145,
+                    "mmdb": 7889714
                 }
             },
             "columns": {
@@ -726,7 +726,7 @@
                     },
                     {
                         "name": "hits_days_pct",
-                        "type": "float"
+                        "type": "integer"
                     },
                     {
                         "name": "providers_num",
@@ -752,7 +752,7 @@
                     },
                     {
                         "name": "hits_days_pct",
-                        "type": "float"
+                        "type": "integer"
                     },
                     {
                         "name": "providers_num",
@@ -775,7 +775,7 @@
             "docs": "https://docs.vpndetection.io/database/dcproxy-ip/dcproxy-ip-60d",
             "page": "https://vpndetection.io/databases/datacenter-proxy-ip",
             "sample": {
-                "cut": "2026-11-24",
+                "cut": "2026-11-30",
                 "rows": 100,
                 "files": {
                     "csv": "dcproxy-ip-60d/dcproxy_ip_60d_v1.sample.csv",
@@ -784,10 +784,10 @@
                 }
             },
             "database": {
-                "entries": 1345003,
+                "entries": 1343048,
                 "size": {
-                    "csvgz": 7085950,
-                    "mmdb": 15928379
+                    "csvgz": 6982346,
+                    "mmdb": 15981056
                 }
             },
             "columns": {
@@ -814,7 +814,7 @@
                     },
                     {
                         "name": "hits_days_pct",
-                        "type": "float"
+                        "type": "integer"
                     },
                     {
                         "name": "providers_num",
@@ -840,7 +840,7 @@
                     },
                     {
                         "name": "hits_days_pct",
-                        "type": "float"
+                        "type": "integer"
                     },
                     {
                         "name": "providers_num",
@@ -863,7 +863,7 @@
             "docs": "https://docs.vpndetection.io/database/dcproxy-ip/dcproxy-ip-90d",
             "page": "https://vpndetection.io/databases/datacenter-proxy-ip",
             "sample": {
-                "cut": "2026-11-24",
+                "cut": "2026-11-30",
                 "rows": 100,
                 "files": {
                     "csv": "dcproxy-ip-90d/dcproxy_ip_90d_v1.sample.csv",
@@ -872,10 +872,10 @@
                 }
             },
             "database": {
-                "entries": 1460185,
+                "entries": 1478544,
                 "size": {
-                    "csvgz": 8152153,
-                    "mmdb": 21169209
+                    "csvgz": 8231144,
+                    "mmdb": 21645965
                 }
             },
             "columns": {
@@ -902,7 +902,7 @@
                     },
                     {
                         "name": "hits_days_pct",
-                        "type": "float"
+                        "type": "integer"
                     },
                     {
                         "name": "providers_num",
@@ -928,7 +928,7 @@
                     },
                     {
                         "name": "hits_days_pct",
-                        "type": "float"
+                        "type": "integer"
                     },
                     {
                         "name": "providers_num",

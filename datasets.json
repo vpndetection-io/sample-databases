@@ -15,7 +15,7 @@
             "docs": "https://docs.vpndetection.io/database/vpn-ip/vpn-ip",
             "page": "https://vpndetection.io/databases/vpn-ip",
             "sample": {
-                "cut": "2026-11-24",
+                "cut": "2026-12-01",
                 "rows": 100,
                 "files": {
                     "csv": "vpn-ip/vpn_ip_v1.sample.csv",
@@ -24,10 +24,10 @@
                 }
             },
             "database": {
-                "entries": 15809810,
+                "entries": 16702484,
                 "size": {
-                    "csvgz": 114394854,
-                    "mmdb": 94600149
+                    "csvgz": 123119340,
+                    "mmdb": 165153611
                 }
             },
             "columns": {
@@ -83,7 +83,7 @@
             "docs": "https://docs.vpndetection.io/database/vpn-ip/vpn-ip-extended",
             "page": "https://vpndetection.io/databases/vpn-ip-extended",
             "sample": {
-                "cut": "2026-11-24",
+                "cut": "2026-12-01",
                 "rows": 100,
                 "files": {
                     "csv": "vpn-ip-extended/vpn_ip_extended_v1.sample.csv",
@@ -92,10 +92,10 @@
                 }
             },
             "database": {
-                "entries": 16445980,
+                "entries": 16769334,
                 "size": {
-                    "csvgz": 123499327,
-                    "mmdb": 151701642
+                    "csvgz": 126321065,
+                    "mmdb": 165860745
                 }
             },
             "columns": {
@@ -159,7 +159,7 @@
             "docs": "https://docs.vpndetection.io/database/hosting-ip/hosting-ip",
             "page": "https://vpndetection.io/databases/hosting-ip",
             "sample": {
-                "cut": "2026-11-24",
+                "cut": "2026-12-01",
                 "rows": 100,
                 "files": {
                     "csv": "hosting-ip/hosting_ip_v1.sample.csv",
@@ -168,10 +168,10 @@
                 }
             },
             "database": {
-                "entries": 483899,
+                "entries": 483737,
                 "size": {
-                    "csvgz": 3465075,
-                    "mmdb": 5927338
+                    "csvgz": 3450878,
+                    "mmdb": 5813876
                 }
             },
             "columns": {
@@ -227,7 +227,7 @@
             "docs": "https://docs.vpndetection.io/database/tor-ip",
             "page": "https://vpndetection.io/databases/tor-ip",
             "sample": {
-                "cut": "2026-11-24",
+                "cut": "2026-12-01",
                 "rows": 100,
                 "files": {
                     "csv": "tor-ip/tor_ip_v1.sample.csv",
@@ -236,10 +236,10 @@
                 }
             },
             "database": {
-                "entries": 13509,
+                "entries": 13633,
                 "size": {
-                    "csvgz": 113148,
-                    "mmdb": 935934
+                    "csvgz": 114359,
+                    "mmdb": 947343
                 }
             },
             "columns": {
@@ -287,7 +287,7 @@
             "docs": "https://docs.vpndetection.io/database/relay-ip/relay-ip",
             "page": "https://vpndetection.io/databases/relay-ip",
             "sample": {
-                "cut": "2026-11-24",
+                "cut": "2026-12-01",
                 "rows": 100,
                 "files": {
                     "csv": "relay-ip/relay_ip_v1.sample.csv",
@@ -296,10 +296,10 @@
                 }
             },
             "database": {
-                "entries": 185612,
+                "entries": 184689,
                 "size": {
-                    "csvgz": 1259948,
-                    "mmdb": 1211017
+                    "csvgz": 1251630,
+                    "mmdb": 1195718
                 }
             },
             "columns": {
@@ -355,7 +355,7 @@
             "docs": "https://docs.vpndetection.io/database/cdn-ip/cdn-ip",
             "page": "https://vpndetection.io/databases/cdn-ip",
             "sample": {
-                "cut": "2026-11-24",
+                "cut": "2026-12-01",
                 "rows": 100,
                 "files": {
                     "csv": "cdn-ip/cdn_ip_v1.sample.csv",
@@ -364,10 +364,10 @@
                 }
             },
             "database": {
-                "entries": 161132,
+                "entries": 181747,
                 "size": {
-                    "csvgz": 1031348,
-                    "mmdb": 1236624
+                    "csvgz": 1164362,
+                    "mmdb": 1412800
                 }
             },
             "columns": {
@@ -951,7 +951,7 @@
             "docs": "https://docs.vpndetection.io/database/pubproxy-ip/pubproxy-ip-1d",
             "page": "https://vpndetection.io/databases/public-proxy-ip",
             "sample": {
-                "cut": "2026-11-24",
+                "cut": "2026-12-01",
                 "rows": 100,
                 "files": {
                     "csv": "pubproxy-ip-1d/pubproxy_ip_1d_v1.sample.csv",
@@ -960,10 +960,10 @@
                 }
             },
             "database": {
-                "entries": 18166,
+                "entries": 18024,
                 "size": {
-                    "csvgz": 132952,
-                    "mmdb": 1019724
+                    "csvgz": 132151,
+                    "mmdb": 1011747
                 }
             },
             "columns": {
@@ -1055,7 +1055,7 @@
             "docs": "https://docs.vpndetection.io/database/pubproxy-ip/pubproxy-ip-7d",
             "page": "https://vpndetection.io/databases/public-proxy-ip",
             "sample": {
-                "cut": "2026-11-24",
+                "cut": "2026-12-01",
                 "rows": 100,
                 "files": {
                     "csv": "pubproxy-ip-7d/pubproxy_ip_7d_v1.sample.csv",
@@ -1064,10 +1064,10 @@
                 }
             },
             "database": {
-                "entries": 23927,
+                "entries": 24302,
                 "size": {
-                    "csvgz": 191498,
-                    "mmdb": 1629420
+                    "csvgz": 196912,
+                    "mmdb": 1695849
                 }
             },
             "columns": {
@@ -1159,7 +1159,7 @@
             "docs": "https://docs.vpndetection.io/database/pubproxy-ip/pubproxy-ip-14d",
             "page": "https://vpndetection.io/databases/public-proxy-ip",
             "sample": {
-                "cut": "2026-11-24",
+                "cut": "2026-12-01",
                 "rows": 100,
                 "files": {
                     "csv": "pubproxy-ip-14d/pubproxy_ip_14d_v1.sample.csv",
@@ -1168,10 +1168,10 @@
                 }
             },
             "database": {
-                "entries": 28793,
+                "entries": 28887,
                 "size": {
-                    "csvgz": 245433,
-                    "mmdb": 2297622
+                    "csvgz": 247175,
+                    "mmdb": 2287680
                 }
             },
             "columns": {
@@ -1263,7 +1263,7 @@
             "docs": "https://docs.vpndetection.io/database/pubproxy-ip/pubproxy-ip-30d",
             "page": "https://vpndetection.io/databases/public-proxy-ip",
             "sample": {
-                "cut": "2026-11-24",
+                "cut": "2026-12-01",
                 "rows": 100,
                 "files": {
                     "csv": "pubproxy-ip-30d/pubproxy_ip_30d_v1.sample.csv",
@@ -1272,10 +1272,10 @@
                 }
             },
             "database": {
-                "entries": 38346,
+                "entries": 38483,
                 "size": {
-                    "csvgz": 352759,
-                    "mmdb": 3552339
+                    "csvgz": 355074,
+                    "mmdb": 3611229
                 }
             },
             "columns": {
@@ -1367,7 +1367,7 @@
             "docs": "https://docs.vpndetection.io/database/pubproxy-ip/pubproxy-ip-60d",
             "page": "https://vpndetection.io/databases/public-proxy-ip",
             "sample": {
-                "cut": "2026-11-24",
+                "cut": "2026-12-01",
                 "rows": 100,
                 "files": {
                     "csv": "pubproxy-ip-60d/pubproxy_ip_60d_v1.sample.csv",
@@ -1376,10 +1376,10 @@
                 }
             },
             "database": {
-                "entries": 44452,
+                "entries": 47830,
                 "size": {
-                    "csvgz": 414002,
-                    "mmdb": 4132287
+                    "csvgz": 454409,
+                    "mmdb": 4665185
                 }
             },
             "columns": {
@@ -1471,7 +1471,7 @@
             "docs": "https://docs.vpndetection.io/database/pubproxy-ip/pubproxy-ip-90d",
             "page": "https://vpndetection.io/databases/public-proxy-ip",
             "sample": {
-                "cut": "2026-11-24",
+                "cut": "2026-12-01",
                 "rows": 100,
                 "files": {
                     "csv": "pubproxy-ip-90d/pubproxy_ip_90d_v1.sample.csv",
@@ -1480,10 +1480,10 @@
                 }
             },
             "database": {
-                "entries": 46791,
+                "entries": 50131,
                 "size": {
-                    "csvgz": 436382,
-                    "mmdb": 4281911
+                    "csvgz": 477530,
+                    "mmdb": 4812805
                 }
             },
             "columns": {

@@ -18,6 +18,12 @@
 | [Datacenter Proxy IP 30d](dcproxy-ip-30d/) | Datacenter-hosted proxy IPs seen in the last 30 days, with provider attribution. | CSV, MMDB | Daily |
 | [Datacenter Proxy IP 60d](dcproxy-ip-60d/) | Datacenter-hosted proxy IPs seen in the last 60 days, with provider attribution. | CSV, MMDB | Daily |
 | [Datacenter Proxy IP 90d](dcproxy-ip-90d/) | Datacenter-hosted proxy IPs seen in the last 90 days, with provider attribution. | CSV, MMDB | Daily |
+| [ISP Proxy IP 1d](ispproxy-ip-1d/) | ISP proxy IPs, proxy servers on address space an ISP registers or announces, seen in the last 24 hours, with provider attribution where known. | CSV, MMDB | Daily |
+| [ISP Proxy IP 7d](ispproxy-ip-7d/) | ISP proxy IPs, proxy servers on address space an ISP registers or announces, seen in the last 7 days, with provider attribution where known. | CSV, MMDB | Daily |
+| [ISP Proxy IP 14d](ispproxy-ip-14d/) | ISP proxy IPs, proxy servers on address space an ISP registers or announces, seen in the last 14 days, with provider attribution where known. | CSV, MMDB | Daily |
+| [ISP Proxy IP 30d](ispproxy-ip-30d/) | ISP proxy IPs, proxy servers on address space an ISP registers or announces, seen in the last 30 days, with provider attribution where known. | CSV, MMDB | Daily |
+| [ISP Proxy IP 60d](ispproxy-ip-60d/) | ISP proxy IPs, proxy servers on address space an ISP registers or announces, seen in the last 60 days, with provider attribution where known. | CSV, MMDB | Daily |
+| [ISP Proxy IP 90d](ispproxy-ip-90d/) | ISP proxy IPs, proxy servers on address space an ISP registers or announces, seen in the last 90 days, with provider attribution where known. | CSV, MMDB | Daily |
 | [Public Proxy IP 1d](pubproxy-ip-1d/) | Addresses where public proxies listened or their traffic exited in the last 24 hours, each flagged entry, exit or both. | CSV, MMDB | Daily |
 | [Public Proxy IP 7d](pubproxy-ip-7d/) | Addresses where public proxies listened or their traffic exited in the last 7 days, each flagged entry, exit or both. | CSV, MMDB | Daily |
 | [Public Proxy IP 14d](pubproxy-ip-14d/) | Addresses where public proxies listened or their traffic exited in the last 14 days, each flagged entry, exit or both. | CSV, MMDB | Daily |

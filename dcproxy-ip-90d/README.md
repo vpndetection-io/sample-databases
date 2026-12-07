@@ -7,8 +7,8 @@ Datacenter-hosted proxy IPs seen in the last 90 days, with provider attribution.
 | ID | `dcproxy_ip_90d_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 1,478,544 entries, 7.85 MB as CSV and 20.6 MB as MMDB, on 2026-11-30 |
-| This sample | 100 rows from the 2026-11-30 build |
+| Full database | 1,517,454 entries, 8.05 MB as CSV and 21.2 MB as MMDB, on 2026-12-07 |
+| This sample | 100 rows from the 2026-12-07 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://vpndetection.io/contact?purpose=evaluation&subject=Datacenter+Proxy+IP+Database+evaluation&products=Datacenter+Proxy+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=dcproxy-ip-90d) |
 | Docs | [docs.vpndetection.io/database/dcproxy-ip/dcproxy-ip-90d](https://docs.vpndetection.io/database/dcproxy-ip/dcproxy-ip-90d?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=dcproxy-ip-90d) |
 
@@ -31,9 +31,9 @@ Datacenter-hosted proxy IPs seen in the last 90 days, with provider attribution.
 | `ip` | `ipaddress` | IP address a datacenter proxy service sells or runs on. | `1.0.168.65` |
 | `provider` | `string` | Datacenter proxy provider's unique ID. | `floppydata` |
 | `first_seen` | `date` | First time within this window this IP was seen as a datacenter proxy address. | `2026-11-13` |
-| `last_seen` | `date` | Last time within this window this IP was seen as a datacenter proxy address. | `2026-11-27` |
-| `hits` | `integer` | Sightings within this window: one per time it was seen as an exit, or one a day as an address of a proxy server or of a proxy company's own range. | `17` |
-| `hits_days_pct` | `integer` | The highest share of this window's days, in percent, on which any one provider saw this IP. | `10` |
+| `last_seen` | `date` | Last time within this window this IP was seen as a datacenter proxy address. | `2026-12-04` |
+| `hits` | `integer` | Sightings within this window: one per time it was seen as an exit, or one a day as an address of a proxy server or of a proxy company's own range. | `22` |
+| `hits_days_pct` | `integer` | The highest share of this window's days, in percent, on which any one provider saw this IP. | `14` |
 | `providers_num` | `integer` | Number of distinct providers attributing this IP within this window. | `1` |
 
 ### MMDB (`mmdb`)
@@ -44,9 +44,9 @@ Each record is looked up by IP address and holds:
 | --- | --- | --- | --- |
 | `provider` | `string` | Datacenter proxy provider's unique ID. | `floppydata` |
 | `first_seen` | `date` | First time within this window this IP was seen as a datacenter proxy address. | `2026-11-13` |
-| `last_seen` | `date` | Last time within this window this IP was seen as a datacenter proxy address. | `2026-11-27` |
-| `hits` | `integer` | Sightings within this window: one per time it was seen as an exit, or one a day as an address of a proxy server or of a proxy company's own range. | `17` |
-| `hits_days_pct` | `integer` | The highest share of this window's days, in percent, on which any one provider saw this IP. | `10` |
+| `last_seen` | `date` | Last time within this window this IP was seen as a datacenter proxy address. | `2026-12-04` |
+| `hits` | `integer` | Sightings within this window: one per time it was seen as an exit, or one a day as an address of a proxy server or of a proxy company's own range. | `22` |
+| `hits_days_pct` | `integer` | The highest share of this window's days, in percent, on which any one provider saw this IP. | `14` |
 | `providers_num` | `integer` | Number of distinct providers attributing this IP within this window. | `1` |
 
 ## The full database

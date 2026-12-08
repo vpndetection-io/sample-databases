@@ -7,8 +7,8 @@ Addresses where public proxies listened or their traffic exited in the last 24 h
 | ID | `pubproxy_ip_1d_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 18,024 entries, 129 KB as CSV and 988 KB as MMDB, on 2026-12-01 |
-| This sample | 100 rows from the 2026-12-01 build |
+| Full database | 17,151 entries, 122 KB as CSV and 925 KB as MMDB, on 2026-12-08 |
+| This sample | 100 rows from the 2026-12-08 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://vpndetection.io/contact?purpose=evaluation&subject=Public+Proxy+IP+Database+evaluation&products=Public+Proxy+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=pubproxy-ip-1d) |
 | Docs | [docs.vpndetection.io/database/pubproxy-ip/pubproxy-ip-1d](https://docs.vpndetection.io/database/pubproxy-ip/pubproxy-ip-1d?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=pubproxy-ip-1d) |
 
@@ -38,15 +38,15 @@ Public Proxy IP comes in six windows, 1, 7, 14, 30, 60 and 90 days. A shorter on
 
 | Name | Type | Description | Example |
 | --- | --- | --- | --- |
-| `ip` | `ipaddress` | IP address a public proxy listened on, or sent its traffic out from, within the last 24 hours. | `1.0.149.25` |
+| `ip` | `ipaddress` | IP address a public proxy listened on, or sent its traffic out from, within the last 24 hours. | `1.0.171.213` |
 | `exit` | `boolean` | Whether a public proxy's traffic left from this address within the last 24 hours: the address a request through the proxy arrives from. | `true` |
 | `entry` | `boolean` | Whether a public proxy listened on this address within the last 24 hours. | `true` |
 | `protocols` | `string` | Comma-joined protocols of the proxies listening on or leaving from this address; empty when only the address is known. Values are listed below. | `http,https` |
 | `num_ports` | `integer` | Number of distinct ports a public proxy listened on at this address; 0 when it is only an exit, or its port is not known. | `1` |
 | `num_proxies` | `integer` | Number of distinct public proxies whose traffic left from this address; 0 when it is only an entry. | `2` |
 | `country` | `string` | ISO 3166-1 alpha-2 country code of the IP address. | `TH` |
-| `last_seen` | `date` | Last time within the last 24 hours this address was seen at either end of a public proxy. | `2026-11-30` |
-| `last_usable` | `date` | Last time within the last 24 hours a request through a public proxy was answered with this address at either end; empty when none was. | `2026-11-30` |
+| `last_seen` | `date` | Last time within the last 24 hours this address was seen at either end of a public proxy. | `2026-12-07` |
+| `last_usable` | `date` | Last time within the last 24 hours a request through a public proxy was answered with this address at either end; empty when none was. | `2026-12-07` |
 
 `protocols` is one of:
 
@@ -69,8 +69,8 @@ Each record is looked up by IP address and holds:
 | `num_ports` | `integer` | Number of distinct ports a public proxy listened on at this address; 0 when it is only an exit, or its port is not known. | `1` |
 | `num_proxies` | `integer` | Number of distinct public proxies whose traffic left from this address; 0 when it is only an entry. | `2` |
 | `country` | `string` | ISO 3166-1 alpha-2 country code of the IP address. | `TH` |
-| `last_seen` | `date` | Last time within the last 24 hours this address was seen at either end of a public proxy. | `2026-11-30` |
-| `last_usable` | `date` | Last time within the last 24 hours a request through a public proxy was answered with this address at either end; empty when none was. | `2026-11-30` |
+| `last_seen` | `date` | Last time within the last 24 hours this address was seen at either end of a public proxy. | `2026-12-07` |
+| `last_usable` | `date` | Last time within the last 24 hours a request through a public proxy was answered with this address at either end; empty when none was. | `2026-12-07` |
 
 ## The full database
 

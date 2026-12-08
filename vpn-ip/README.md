@@ -7,8 +7,8 @@ IP ranges observed as VPN infrastructure.
 | ID | `vpn_ip_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 16,702,484 entries, 117 MB as CSV and 158 MB as MMDB, on 2026-12-01 |
-| This sample | 100 rows from the 2026-12-01 build |
+| Full database | 16,988,695 entries, 120 MB as CSV and 160 MB as MMDB, on 2026-12-08 |
+| This sample | 100 rows from the 2026-12-08 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://vpndetection.io/contact?purpose=evaluation&subject=VPN+IP+Database+evaluation&products=VPN+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=vpn-ip) |
 | Docs | [docs.vpndetection.io/database/vpn-ip/vpn-ip](https://docs.vpndetection.io/database/vpn-ip/vpn-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=vpn-ip) |
 
@@ -30,9 +30,9 @@ IP ranges observed as VPN infrastructure.
 | --- | --- | --- | --- |
 | `start_ip` | `ipaddress` | Start IP of the IP range. | `1.0.7.231` |
 | `end_ip` | `ipaddress` | End IP of the IP range. | `1.0.7.231` |
-| `provider` | `string` | Commercial VPN provider's unique ID. | `windscribe` |
+| `provider` | `string` | Commercial VPN provider's unique ID. | `softether_org` |
 | `confidence` | `string` | Confidence of the correctness of this observation. | `low` |
-| `last_seen` | `date` | Last time this observation was made. | `2026-11-27` |
+| `last_seen` | `date` | Last time this observation was made. | `2026-12-04` |
 
 ### MMDB (`mmdb`)
 
@@ -40,9 +40,9 @@ Each record is looked up by IP address and holds:
 
 | Name | Type | Description | Example |
 | --- | --- | --- | --- |
-| `provider` | `string` | Commercial VPN provider's unique ID. | `windscribe` |
+| `provider` | `string` | Commercial VPN provider's unique ID. | `softether_org` |
 | `confidence` | `string` | Confidence of the correctness of this observation. | `low` |
-| `last_seen` | `date` | Last time this observation was made. | `2026-11-27` |
+| `last_seen` | `date` | Last time this observation was made. | `2026-12-04` |
 
 ## The full database
 

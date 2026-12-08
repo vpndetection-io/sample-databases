@@ -7,8 +7,8 @@ VPN IP ranges with provider attribution, confidence and detection method.
 | ID | `vpn_ip_extended_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 16,769,334 entries, 120 MB as CSV and 158 MB as MMDB, on 2026-12-01 |
-| This sample | 100 rows from the 2026-12-01 build |
+| Full database | 17,055,084 entries, 123 MB as CSV and 161 MB as MMDB, on 2026-12-08 |
+| This sample | 100 rows from the 2026-12-08 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://vpndetection.io/contact?purpose=evaluation&subject=VPN+IP+Extended+Database+evaluation&products=VPN+IP+Extended+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=vpn-ip-extended) |
 | Docs | [docs.vpndetection.io/database/vpn-ip/vpn-ip-extended](https://docs.vpndetection.io/database/vpn-ip/vpn-ip-extended?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=vpn-ip-extended) |
 
@@ -33,7 +33,7 @@ VPN IP ranges with provider attribution, confidence and detection method.
 | `provider` | `string` | Commercial VPN provider's unique ID. Empty when the range is confirmed VPN infrastructure we have not yet attributed to a named operator. | `watchguard` |
 | `method` | `string` | How this range was established. Values are listed below. | `scan` |
 | `confidence` | `string` | Confidence of the correctness of this observation. | `low` |
-| `last_seen` | `date` | Last time this observation was made. | `2026-11-27` |
+| `last_seen` | `date` | Last time this observation was made. | `2026-12-04` |
 
 `method` is one of:
 
@@ -53,7 +53,7 @@ Each record is looked up by IP address and holds:
 | `provider` | `string` | Commercial VPN provider's unique ID. Empty when the range is confirmed VPN infrastructure we have not yet attributed to a named operator. | `watchguard` |
 | `method` | `string` | How this range was established. Values are listed below. | `scan` |
 | `confidence` | `string` | Confidence of the correctness of this observation. | `low` |
-| `last_seen` | `date` | Last time this observation was made. | `2026-11-27` |
+| `last_seen` | `date` | Last time this observation was made. | `2026-12-04` |
 
 ## The full database
 

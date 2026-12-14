@@ -45,7 +45,7 @@ A row's `provider` is an empty string where the address isn't attributed to a pr
 | Value | Description |
 | --- | --- |
 | `high` | A proxy service is known to sell or run the address. |
-| `medium` | The address runs as a proxy server whose seller isn't known. |
+| `medium` | The address runs as a proxy server that no proxy service is confirmed to sell; provider, where set, names the likely one. |
 | `low` | The address shares a leased block with high or medium addresses. |
 
 ### MMDB (`mmdb`)

@@ -7,8 +7,8 @@ IP ranges of privacy relays, such as iCloud Private Relay, and of enterprise web
 | ID | `relay_ip_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 183,468 entries, 1.19 MB as CSV and 1.13 MB as MMDB, on 2026-12-08 |
-| This sample | 100 rows from the 2026-12-08 build |
+| Full database | 184,106 entries, 1.19 MB as CSV and 1.13 MB as MMDB, on 2026-12-15 |
+| This sample | 100 rows from the 2026-12-15 build |
 | License | This sample and the full database: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Docs | [docs.vpndetection.io/database/relay-ip/relay-ip](https://docs.vpndetection.io/database/relay-ip/relay-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=relay-ip) |
 
@@ -30,11 +30,11 @@ Free under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), like
 
 | Name | Type | Description | Example |
 | --- | --- | --- | --- |
-| `start_ip` | `ipaddress` | Start IP of the IP range. | `3.0.6.66` |
-| `end_ip` | `ipaddress` | End IP of the IP range. | `3.0.6.66` |
-| `provider` | `string` | Relay/proxy provider's unique ID. | `cisco_secure_access` |
+| `start_ip` | `ipaddress` | Start IP of the IP range. | `1.37.66.210` |
+| `end_ip` | `ipaddress` | End IP of the IP range. | `1.37.66.210` |
+| `provider` | `string` | Relay/proxy provider's unique ID. | `akamai_secure_internet_access` |
 | `confidence` | `string` | Confidence of the correctness of this observation. | `medium` |
-| `last_seen` | `date` | Last time this observation was made. | `2026-12-04` |
+| `last_seen` | `date` | Last time this observation was made. | `2026-12-05` |
 
 ### MMDB (`mmdb`)
 
@@ -42,9 +42,9 @@ Each record is looked up by IP address and holds:
 
 | Name | Type | Description | Example |
 | --- | --- | --- | --- |
-| `provider` | `string` | Relay/proxy provider's unique ID. | `cisco_secure_access` |
+| `provider` | `string` | Relay/proxy provider's unique ID. | `akamai_secure_internet_access` |
 | `confidence` | `string` | Confidence of the correctness of this observation. | `medium` |
-| `last_seen` | `date` | Last time this observation was made. | `2026-12-04` |
+| `last_seen` | `date` | Last time this observation was made. | `2026-12-05` |
 
 ## The full database
 

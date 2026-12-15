@@ -7,8 +7,8 @@ Addresses where public proxies listened or their traffic exited in the last 30 d
 | ID | `pubproxy_ip_30d_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 38,754 entries, 355 KB as CSV and 3.61 MB as MMDB, on 2026-12-08 |
-| This sample | 100 rows from the 2026-12-08 build |
+| Full database | 39,055 entries, 361 KB as CSV and 3.67 MB as MMDB, on 2026-12-15 |
+| This sample | 100 rows from the 2026-12-15 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://vpndetection.io/contact?purpose=evaluation&subject=Public+Proxy+IP+Database+evaluation&products=Public+Proxy+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=pubproxy-ip-30d) |
 | Docs | [docs.vpndetection.io/database/pubproxy-ip/pubproxy-ip-30d](https://docs.vpndetection.io/database/pubproxy-ip/pubproxy-ip-30d?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=pubproxy-ip-30d) |
 

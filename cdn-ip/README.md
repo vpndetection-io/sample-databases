@@ -7,8 +7,8 @@ IP ranges operated by content delivery networks.
 | ID | `cdn_ip_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 180,460 entries, 1.11 MB as CSV and 1.39 MB as MMDB, on 2026-12-08 |
-| This sample | 100 rows from the 2026-12-08 build |
+| Full database | 185,992 entries, 1.15 MB as CSV and 1.43 MB as MMDB, on 2026-12-15 |
+| This sample | 100 rows from the 2026-12-15 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://vpndetection.io/contact?purpose=evaluation&subject=CDN+IP+Database+evaluation&products=CDN+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=cdn-ip) |
 | Docs | [docs.vpndetection.io/database/cdn-ip/cdn-ip](https://docs.vpndetection.io/database/cdn-ip/cdn-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=cdn-ip) |
 
@@ -29,10 +29,10 @@ IP ranges operated by content delivery networks.
 | Name | Type | Description | Example |
 | --- | --- | --- | --- |
 | `start_ip` | `ipaddress` | Start IP of the IP range. | `1.0.0.0` |
-| `end_ip` | `ipaddress` | End IP of the IP range. | `1.0.0.255` |
+| `end_ip` | `ipaddress` | End IP of the IP range. | `1.0.0.0` |
 | `provider` | `string` | CDN provider's unique ID. | `cloudflare` |
 | `confidence` | `string` | Confidence of the correctness of this observation. | `high` |
-| `last_seen` | `date` | Last time this observation was made. | `2026-12-08` |
+| `last_seen` | `date` | Last time this observation was made. | `2026-12-15` |
 
 ### MMDB (`mmdb`)
 
@@ -42,7 +42,7 @@ Each record is looked up by IP address and holds:
 | --- | --- | --- | --- |
 | `provider` | `string` | CDN provider's unique ID. | `cloudflare` |
 | `confidence` | `string` | Confidence of the correctness of this observation. | `high` |
-| `last_seen` | `date` | Last time this observation was made. | `2026-12-08` |
+| `last_seen` | `date` | Last time this observation was made. | `2026-12-15` |
 
 ## The full database
 

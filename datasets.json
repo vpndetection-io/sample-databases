@@ -951,7 +951,7 @@
             "docs": "https://docs.vpndetection.io/database/ispproxy-ip/ispproxy-ip",
             "page": "https://vpndetection.io/databases/isp-proxy-ip",
             "sample": {
-                "cut": "2026-12-11",
+                "cut": "2026-12-18",
                 "rows": 100,
                 "files": {
                     "csv": "ispproxy-ip/ispproxy_ip_v1.sample.csv",
@@ -960,10 +960,10 @@
                 }
             },
             "database": {
-                "entries": 1279263,
+                "entries": 1378859,
                 "size": {
-                    "csvgz": 3631604,
-                    "mmdb": 60219
+                    "csvgz": 3906973,
+                    "mmdb": 68729
                 }
             },
             "columns": {

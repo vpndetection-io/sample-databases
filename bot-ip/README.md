@@ -7,8 +7,8 @@ IP ranges bots use, from search and AI crawlers to monitors, scanners and webhoo
 | ID | `bot_ip_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 46,871 entries, 446 KB as CSV and 1.52 MB as MMDB, on 2026-12-12 |
-| This sample | 100 rows from the 2026-12-12 build |
+| Full database | 56,750 entries, 543 KB as CSV and 1.77 MB as MMDB, on 2026-12-19 |
+| This sample | 100 rows from the 2026-12-19 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://vpndetection.io/contact?purpose=evaluation&subject=Bot+IP+Database+evaluation&products=Bot+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=bot-ip) |
 | Docs | [docs.vpndetection.io/database/bot-ip/bot-ip](https://docs.vpndetection.io/database/bot-ip/bot-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=bot-ip) |
 
@@ -37,7 +37,7 @@ For letting a verified crawler through bot rules by the operator that vouches fo
 | `verified_by` | `string` | How a verified range verified, empty for any other identity. | `list` |
 | `confidence` | `string` | How sure we are the range is what the row says: high, medium or low. | `high` |
 | `first_seen` | `date` | The first day the range was seen as such. | `2026-11-21` |
-| `last_seen` | `date` | The last day the range was seen as such. | `2026-12-09` |
+| `last_seen` | `date` | The last day the range was seen as such. | `2026-12-18` |
 
 `categories` is one of:
 
@@ -89,7 +89,7 @@ Each record is looked up by IP address and holds:
 | `verified_by` | `string` | How a verified range verified, empty for any other identity. | `list` |
 | `confidence` | `string` | How sure we are the range is what the row says: high, medium or low. | `high` |
 | `first_seen` | `date` | The first day the range was seen as such. | `2026-11-21` |
-| `last_seen` | `date` | The last day the range was seen as such. | `2026-12-09` |
+| `last_seen` | `date` | The last day the range was seen as such. | `2026-12-18` |
 
 ## The full database
 

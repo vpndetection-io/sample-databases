@@ -7,8 +7,8 @@ Datacenter-hosted proxy IPs seen in the last 60 days, with provider attribution.
 | ID | `dcproxy_ip_60d_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 1,470,077 entries, 7.23 MB as CSV and 15.3 MB as MMDB, on 2026-12-14 |
-| This sample | 100 rows from the 2026-12-14 build |
+| Full database | 1,470,008 entries, 7.15 MB as CSV and 14.3 MB as MMDB, on 2026-12-21 |
+| This sample | 100 rows from the 2026-12-21 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://vpndetection.io/contact?purpose=evaluation&subject=Datacenter+Proxy+IP+Database+evaluation&products=Datacenter+Proxy+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=dcproxy-ip-60d) |
 | Docs | [docs.vpndetection.io/database/dcproxy-ip/dcproxy-ip-60d](https://docs.vpndetection.io/database/dcproxy-ip/dcproxy-ip-60d?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=dcproxy-ip-60d) |
 

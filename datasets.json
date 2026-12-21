@@ -423,7 +423,7 @@
             "docs": "https://docs.vpndetection.io/database/dcproxy-ip/dcproxy-ip-1d",
             "page": "https://vpndetection.io/databases/datacenter-proxy-ip",
             "sample": {
-                "cut": "2026-12-14",
+                "cut": "2026-12-21",
                 "rows": 100,
                 "files": {
                     "csv": "dcproxy-ip-1d/dcproxy_ip_1d_v1.sample.csv",
@@ -432,10 +432,10 @@
                 }
             },
             "database": {
-                "entries": 816125,
+                "entries": 823998,
                 "size": {
-                    "csvgz": 2371077,
-                    "mmdb": 761275
+                    "csvgz": 2354008,
+                    "mmdb": 504219
                 }
             },
             "columns": {
@@ -511,7 +511,7 @@
             "docs": "https://docs.vpndetection.io/database/dcproxy-ip/dcproxy-ip-7d",
             "page": "https://vpndetection.io/databases/datacenter-proxy-ip",
             "sample": {
-                "cut": "2026-12-14",
+                "cut": "2026-12-21",
                 "rows": 100,
                 "files": {
                     "csv": "dcproxy-ip-7d/dcproxy_ip_7d_v1.sample.csv",
@@ -520,10 +520,10 @@
                 }
             },
             "database": {
-                "entries": 966644,
+                "entries": 948506,
                 "size": {
-                    "csvgz": 3514559,
-                    "mmdb": 3237152
+                    "csvgz": 3261656,
+                    "mmdb": 2068865
                 }
             },
             "columns": {
@@ -599,7 +599,7 @@
             "docs": "https://docs.vpndetection.io/database/dcproxy-ip/dcproxy-ip-14d",
             "page": "https://vpndetection.io/databases/datacenter-proxy-ip",
             "sample": {
-                "cut": "2026-12-14",
+                "cut": "2026-12-21",
                 "rows": 100,
                 "files": {
                     "csv": "dcproxy-ip-14d/dcproxy_ip_14d_v1.sample.csv",
@@ -608,10 +608,10 @@
                 }
             },
             "database": {
-                "entries": 1052346,
+                "entries": 1036309,
                 "size": {
-                    "csvgz": 4143317,
-                    "mmdb": 5207192
+                    "csvgz": 4001338,
+                    "mmdb": 4253899
                 }
             },
             "columns": {
@@ -687,7 +687,7 @@
             "docs": "https://docs.vpndetection.io/database/dcproxy-ip/dcproxy-ip-30d",
             "page": "https://vpndetection.io/databases/datacenter-proxy-ip",
             "sample": {
-                "cut": "2026-12-14",
+                "cut": "2026-12-21",
                 "rows": 100,
                 "files": {
                     "csv": "dcproxy-ip-30d/dcproxy_ip_30d_v1.sample.csv",
@@ -696,10 +696,10 @@
                 }
             },
             "database": {
-                "entries": 1224448,
+                "entries": 1187230,
                 "size": {
-                    "csvgz": 5340521,
-                    "mmdb": 8889162
+                    "csvgz": 5197295,
+                    "mmdb": 8204550
                 }
             },
             "columns": {
@@ -775,7 +775,7 @@
             "docs": "https://docs.vpndetection.io/database/dcproxy-ip/dcproxy-ip-60d",
             "page": "https://vpndetection.io/databases/datacenter-proxy-ip",
             "sample": {
-                "cut": "2026-12-14",
+                "cut": "2026-12-21",
                 "rows": 100,
                 "files": {
                     "csv": "dcproxy-ip-60d/dcproxy_ip_60d_v1.sample.csv",
@@ -784,10 +784,10 @@
                 }
             },
             "database": {
-                "entries": 1470077,
+                "entries": 1470008,
                 "size": {
-                    "csvgz": 7582244,
-                    "mmdb": 16083603
+                    "csvgz": 7500104,
+                    "mmdb": 15003489
                 }
             },
             "columns": {
@@ -863,7 +863,7 @@
             "docs": "https://docs.vpndetection.io/database/dcproxy-ip/dcproxy-ip-90d",
             "page": "https://vpndetection.io/databases/datacenter-proxy-ip",
             "sample": {
-                "cut": "2026-12-14",
+                "cut": "2026-12-21",
                 "rows": 100,
                 "files": {
                     "csv": "dcproxy-ip-90d/dcproxy_ip_90d_v1.sample.csv",
@@ -872,10 +872,10 @@
                 }
             },
             "database": {
-                "entries": 1654637,
+                "entries": 1647868,
                 "size": {
-                    "csvgz": 9226173,
-                    "mmdb": 23168413
+                    "csvgz": 9159940,
+                    "mmdb": 22585154
                 }
             },
             "columns": {

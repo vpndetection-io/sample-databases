@@ -7,8 +7,8 @@ Addresses where public proxies listened or their traffic exited in the last 14 d
 | ID | `pubproxy_ip_14d_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 29,593 entries, 255 KB as CSV and 2.43 MB as MMDB, on 2026-12-15 |
-| This sample | 100 rows from the 2026-12-15 build |
+| Full database | 28,681 entries, 238 KB as CSV and 2.12 MB as MMDB, on 2026-12-22 |
+| This sample | 100 rows from the 2026-12-22 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://vpndetection.io/contact?purpose=evaluation&subject=Public+Proxy+IP+Database+evaluation&products=Public+Proxy+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=pubproxy-ip-14d) |
 | Docs | [docs.vpndetection.io/database/pubproxy-ip/pubproxy-ip-14d](https://docs.vpndetection.io/database/pubproxy-ip/pubproxy-ip-14d?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=pubproxy-ip-14d) |
 
@@ -38,15 +38,15 @@ Public Proxy IP comes in six windows, 1, 7, 14, 30, 60 and 90 days. A shorter on
 
 | Name | Type | Description | Example |
 | --- | --- | --- | --- |
-| `ip` | `ipaddress` | IP address a public proxy listened on, or sent its traffic out from, within the last 14 days. | `1.0.149.25` |
+| `ip` | `ipaddress` | IP address a public proxy listened on, or sent its traffic out from, within the last 14 days. | `1.0.170.50` |
 | `exit` | `boolean` | Whether a public proxy's traffic left from this address within the last 14 days: the address a request through the proxy arrives from. | `false` |
 | `entry` | `boolean` | Whether a public proxy listened on this address within the last 14 days. | `true` |
-| `protocols` | `string` | Comma-joined protocols of the proxies listening on or leaving from this address; empty when only the address is known. Values are listed below. | `http,https` |
+| `protocols` | `string` | Comma-joined protocols of the proxies listening on or leaving from this address; empty when only the address is known. Values are listed below. | `socks4` |
 | `num_ports` | `integer` | Number of distinct ports a public proxy listened on at this address; 0 when it is only an exit, or its port is not known. | `1` |
 | `num_proxies` | `integer` | Number of distinct public proxies whose traffic left from this address; 0 when it is only an entry. | `0` |
 | `country` | `string` | ISO 3166-1 alpha-2 country code of the IP address. | `TH` |
-| `last_seen` | `date` | Last time within the last 14 days this address was seen at either end of a public proxy. | `2026-12-06` |
-| `last_usable` | `date` | Last time within the last 14 days a request through a public proxy was answered with this address at either end; empty when none was. | `2026-12-13` |
+| `last_seen` | `date` | Last time within the last 14 days this address was seen at either end of a public proxy. | `2026-12-21` |
+| `last_usable` | `date` | Last time within the last 14 days a request through a public proxy was answered with this address at either end; empty when none was. | `2026-12-21` |
 
 `protocols` is one of:
 
@@ -65,12 +65,12 @@ Each record is looked up by IP address and holds:
 | --- | --- | --- | --- |
 | `exit` | `boolean` | Whether a public proxy's traffic left from this address within the last 14 days: the address a request through the proxy arrives from ("true" or "false"). | `false` |
 | `entry` | `boolean` | Whether a public proxy listened on this address within the last 14 days ("true" or "false"). | `true` |
-| `protocols` | `string` | Comma-joined protocols of the proxies listening on or leaving from this address; empty when only the address is known. Values are listed below. | `http,https` |
+| `protocols` | `string` | Comma-joined protocols of the proxies listening on or leaving from this address; empty when only the address is known. Values are listed below. | `socks4` |
 | `num_ports` | `integer` | Number of distinct ports a public proxy listened on at this address; 0 when it is only an exit, or its port is not known. | `1` |
 | `num_proxies` | `integer` | Number of distinct public proxies whose traffic left from this address; 0 when it is only an entry. | `0` |
 | `country` | `string` | ISO 3166-1 alpha-2 country code of the IP address. | `TH` |
-| `last_seen` | `date` | Last time within the last 14 days this address was seen at either end of a public proxy. | `2026-12-06` |
-| `last_usable` | `date` | Last time within the last 14 days a request through a public proxy was answered with this address at either end; empty when none was. | `2026-12-13` |
+| `last_seen` | `date` | Last time within the last 14 days this address was seen at either end of a public proxy. | `2026-12-21` |
+| `last_usable` | `date` | Last time within the last 14 days a request through a public proxy was answered with this address at either end; empty when none was. | `2026-12-21` |
 
 ## The full database
 

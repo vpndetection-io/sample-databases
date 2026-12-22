@@ -7,8 +7,8 @@ Addresses where public proxies listened or their traffic exited in the last 90 d
 | ID | `pubproxy_ip_90d_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 56,985 entries, 552 KB as CSV and 5.77 MB as MMDB, on 2026-12-15 |
-| This sample | 100 rows from the 2026-12-15 build |
+| Full database | 59,867 entries, 582 KB as CSV and 6.10 MB as MMDB, on 2026-12-22 |
+| This sample | 100 rows from the 2026-12-22 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://vpndetection.io/contact?purpose=evaluation&subject=Public+Proxy+IP+Database+evaluation&products=Public+Proxy+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=pubproxy-ip-90d) |
 | Docs | [docs.vpndetection.io/database/pubproxy-ip/pubproxy-ip-90d](https://docs.vpndetection.io/database/pubproxy-ip/pubproxy-ip-90d?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=pubproxy-ip-90d) |
 

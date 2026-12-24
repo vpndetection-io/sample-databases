@@ -20,7 +20,11 @@ IP ranges operated by content delivery networks.
 
 ## Overview
 
-IP ranges operated by content delivery networks.
+Hardly anyone browses from a CDN. When your visitors turn up in this file, suspect your own setup: the CDN in front of your site passes requests on from its own addresses, and your app is reading those. [The visitor's address](https://docs.vpndetection.io/get-started/visitor-address?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=cdn-ip) shows where the real one is. The exception is some iPhone users on Private Relay, so ask [Relay IP](https://docs.vpndetection.io/database/relay-ip/relay-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=cdn-ip) before you call a match odd.
+
+The file has a second use, in the other direction. An origin server that should hear from its CDN and from nobody else can check callers against the rows of that one `provider`. This proves which CDN is calling and not whose site it serves, since its other customers send from the same ranges. So have the CDN add a secret header to each request as well, and check that too.
+
+Object storage and website builders are in here too, because they serve pages the same way. Open DNS resolvers aren't, whichever company runs them.
 
 ## Fields
 

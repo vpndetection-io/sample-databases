@@ -20,17 +20,7 @@ Addresses where public proxies listened or their traffic exited in the last 24 h
 
 ## Overview
 
-A public proxy is one anyone can connect through: an HTTP proxy, an HTTP proxy that also tunnels HTTPS connections, or a SOCKS4 or SOCKS5 proxy. Each row is one address seen at either end of a public proxy in the last 24 hours: `exit` if a proxy's traffic left from it, `entry` if a proxy listens on it, or both.
-
-A request through a proxy arrives from the address its traffic leaves from, which is often not the one the proxy listens on, and one proxy can leave from several addresses over time. Each of them is an exit row of its own, so the file is a blocklist as it is.
-
-Use it to spot a signup, login or checkout that arrives through a proxy anyone can use rather than from the person's own connection.
-
-`protocols` are those of the proxies at either end. `num_ports` counts the ports a proxy listens on at the address and `num_proxies` the proxies whose traffic left from it, so each is 0 on a row that is only the other end. `last_usable` is the last day a request through a proxy at the address was answered, empty when none was, and `last_seen` the last day the address was seen at all. An entry with `num_ports` 0 and no `protocols` ran a public proxy whose port isn't known.
-
-The MMDB holds the same rows, a record per address.
-
-Public Proxy IP comes in six windows, 1, 7, 14, 30, 60 and 90 days. A shorter one leaves out the addresses not seen lately.
+Anyone can send traffic through a public proxy, with no account and nothing to pay. That makes it the first thing a cheap script reaches for, and a poor place for a person to type a password or a card number. So refuse a match at a sign-up, and at a login ask for a second factor, since nobody knows who runs the proxy that the password came through. When you refuse, say why and leave another way in: some of these addresses belong to phone networks, which many people share.
 
 ## Fields
 

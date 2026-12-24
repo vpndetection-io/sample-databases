@@ -20,7 +20,11 @@ Datacenter-hosted proxy IPs seen in the last 30 days, with provider attribution.
 
 ## Overview
 
-Datacenter-hosted proxy IPs seen in the last 30 days, with provider attribution.
+Most of this gets counted by the month: the API traffic, the refunds, the bill for bandwidth. Match last month's requests against this file, add up what the matches cost you, and you have the number that decides whether a rule is worth having.
+
+Then see how firm the rule can be. More than half of the addresses were proxies on nearly every day of the month, with a `hits_days_pct` close to 100, and those you can refuse. Around one in six was seen on one day alone and shows a 3, so ask those for more instead.
+
+`providers_num` above 1 means that several services sell the address. `provider` names the one that had it on the most days, so don't blame that service alone.
 
 ## Fields
 

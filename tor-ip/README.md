@@ -20,9 +20,13 @@ Tor node IP ranges.
 
 ## Overview
 
-Tor node IP ranges.
+Someone who reaches you through Tor arrives from one of these addresses, looking exactly like the last Tor user and the next one. That is the reason to stop them at a sign-up, and also the reason a match tells you nothing about the person.
 
-Free under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), like every Open database: credit VPNDetection with a link to [vpndetection.io](https://vpndetection.io/?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=tor-ip), and share what you build from it under the same license.
+The file has every kind of node, those that only hand traffic to another node included. People run such nodes at home and browse from the same line, so on a login a match is better answered with a second factor than with a closed door.
+
+It's a list of this week. An address leaves it about seven days after we last saw a node there, so a log line from the spring proves nothing against today's file, whether it matches or not. If you'll ever have to look back, keep each day's file, since we keep a build for a week.
+
+Tor IP is Open: any account downloads it, and you may build on it, in a product you sell as well. Passing the list on takes [a credit and the same license](https://docs.vpndetection.io/database?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=tor-ip#free-to-use-or-licensed).
 
 ## Fields
 

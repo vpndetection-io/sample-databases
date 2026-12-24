@@ -20,7 +20,11 @@ IP ranges observed as VPN infrastructure.
 
 ## Overview
 
-IP ranges observed as VPN infrastructure.
+When a visitor turns a VPN on, you see an address the service sends them out from, and not their own. This file lists those addresses by range. `provider` names the service where we know it, and most rows have no name. Go by `confidence` and not by the name, since that is the column that says how sure we are.
+
+Let the cost of a mistake choose how much of the file you use. Where a wrong refusal loses a customer, act on rows whose `confidence` is `high` and write the others down. Where a wrong pass breaks a contract, such as a match sold to one country, act on all of them, and tell people why the match won't play.
+
+Two kinds of match deserve a second look. VPN services give addresses back, and a range stays in the file for about 90 days after `last_seen`, so behind an old date there may be somebody new. And companies' own VPN gateways, the kind staff use from home, are in here as well. [VPN Provider](https://docs.vpndetection.io/database/vpn-ip/vpn-provider?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=vpn-ip) marks the ones we can name with `enterprise_vpn`.
 
 ## Fields
 

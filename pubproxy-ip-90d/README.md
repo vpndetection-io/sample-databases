@@ -20,17 +20,11 @@ Addresses where public proxies listened or their traffic exited in the last 90 d
 
 ## Overview
 
-A public proxy is one anyone can connect through: an HTTP proxy, an HTTP proxy that also tunnels HTTPS connections, or a SOCKS4 or SOCKS5 proxy. Each row is one address seen at either end of a public proxy in the last 90 days: `exit` if a proxy's traffic left from it, `entry` if a proxy listens on it, or both.
+The API says `is_pubproxy` of an address for 90 days after a public proxy last listened there or sent from there, and these are those addresses. To reach the same answer on your own server, count both kinds of row. One that is only an `entry` is a match too.
 
-A request through a proxy arrives from the address its traffic leaves from, which is often not the one the proxy listens on, and one proxy can leave from several addresses over time. Each of them is an exit row of its own, so the file is a blocklist as it is.
+Agreeing with the API is one thing and refusing somebody at a sign-up is another. Three months is a long memory for a proxy that may have been open for an afternoon, and about a quarter of the exits here are on phone networks, where the next person with the address is a stranger. The file has the date that the flag leaves out, so refuse on a `last_seen` within the week, and give anything older a question.
 
-Use it to spot a signup, login or checkout that arrives through a proxy anyone can use rather than from the person's own connection.
-
-`protocols` are those of the proxies at either end. `num_ports` counts the ports a proxy listens on at the address and `num_proxies` the proxies whose traffic left from it, so each is 0 on a row that is only the other end. `last_usable` is the last day a request through a proxy at the address was answered, empty when none was, and `last_seen` the last day the address was seen at all. An entry with `num_ports` 0 and no `protocols` ran a public proxy whose port isn't known.
-
-The MMDB holds the same rows, a record per address.
-
-Public Proxy IP comes in six windows, 1, 7, 14, 30, 60 and 90 days. A shorter one leaves out the addresses not seen lately.
+Some older rows have a `num_ports` of 0 and no `protocols`. A public proxy ran at that address, but its port isn't known.
 
 ## Fields
 

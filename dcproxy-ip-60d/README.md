@@ -20,7 +20,11 @@ Datacenter-hosted proxy IPs seen in the last 60 days, with provider attribution.
 
 ## Overview
 
-Datacenter-hosted proxy IPs seen in the last 60 days, with provider attribution.
+Somebody writes to ask why they were turned away in the first week of last month. The shorter files have dropped that week. This one can still say whether the address was a datacenter proxy around then, and which service sold it.
+
+`first_seen` and `last_seen` are the two ends of what we saw, and there may be gaps between them. To find out, turn `hits_days_pct` into days. It is a share of the file's 60, so 75 means 45 days. If about that many days lie between the two dates, there were no gaps, and your answer can be plain: the address was a rented proxy on the day. If there are far more, say that it was seen as a proxy in that period, and offer them another way in.
+
+A `first_seen` shortly after the visit doesn't clear the address. We add proxy services as we find them, and an address starts on the day we first listed it, however long it had been for rent.
 
 ## Fields
 

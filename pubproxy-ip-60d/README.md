@@ -20,17 +20,13 @@ Addresses where public proxies listened or their traffic exited in the last 60 d
 
 ## Overview
 
-A public proxy is one anyone can connect through: an HTTP proxy, an HTTP proxy that also tunnels HTTPS connections, or a SOCKS4 or SOCKS5 proxy. Each row is one address seen at either end of a public proxy in the last 60 days: `exit` if a proxy's traffic left from it, `entry` if a proxy listens on it, or both.
+An address you banned as an open proxy may have stopped being one. Look it up here before you answer the person who wants it unblocked.
 
-A request through a proxy arrives from the address its traffic leaves from, which is often not the one the proxy listens on, and one proxy can leave from several addresses over time. Each of them is an exit row of its own, so the file is a blocklist as it is.
+- **Last seen seven weeks ago**: the machine has most likely been fixed, or the address has gone to someone else. Lift the ban.
+- **Seen this week**: it is still open, or open again. Tell them which `protocols` it was seen with, and lift the ban once they have closed it.
+- **Not here at all**: we haven't seen it open in two months. Lift the ban.
 
-Use it to spot a signup, login or checkout that arrives through a proxy anyone can use rather than from the person's own connection.
-
-`protocols` are those of the proxies at either end. `num_ports` counts the ports a proxy listens on at the address and `num_proxies` the proxies whose traffic left from it, so each is 0 on a row that is only the other end. `last_usable` is the last day a request through a proxy at the address was answered, empty when none was, and `last_seen` the last day the address was seen at all. An entry with `num_ports` 0 and no `protocols` ran a public proxy whose port isn't known.
-
-The MMDB holds the same rows, a record per address.
-
-Public Proxy IP comes in six windows, 1, 7, 14, 30, 60 and 90 days. A shorter one leaves out the addresses not seen lately.
+There is little to gain from checking the 90 day file as well, since nine in ten of its addresses are already in this one.
 
 ## Fields
 

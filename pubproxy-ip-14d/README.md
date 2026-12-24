@@ -20,17 +20,21 @@ Addresses where public proxies listened or their traffic exited in the last 14 d
 
 ## Overview
 
-A public proxy is one anyone can connect through: an HTTP proxy, an HTTP proxy that also tunnels HTTPS connections, or a SOCKS4 or SOCKS5 proxy. Each row is one address seen at either end of a public proxy in the last 14 days: `exit` if a proxy's traffic left from it, `entry` if a proxy listens on it, or both.
+Your access log already knows whether you have this problem. Take the addresses that public proxies send from, and count what each of them did on your site:
 
-A request through a proxy arrives from the address its traffic leaves from, which is often not the one the proxy listens on, and one proxy can leave from several addresses over time. Each of them is an exit row of its own, so the file is a blocklist as it is.
+```bash
+gunzip -c pubproxy_ip_14d_v1.csv.gz | awk -F, '$2 == "true" { print $1 }' > exits.txt
 
-Use it to spot a signup, login or checkout that arrives through a proxy anyone can use rather than from the person's own connection.
+awk 'NR == FNR { seen[$1]; next }
+     $1 in seen { n[$1 " " substr($6, 2)]++ }
+     END { for (k in n) print n[k], k }' exits.txt access.log | sort -rn
+```
 
-`protocols` are those of the proxies at either end. `num_ports` counts the ports a proxy listens on at the address and `num_proxies` the proxies whose traffic left from it, so each is 0 on a row that is only the other end. `last_usable` is the last day a request through a proxy at the address was answered, empty when none was, and `last_seen` the last day the address was seen at all. An entry with `num_ports` 0 and no `protocols` ran a public proxy whose port isn't known.
+Each line it prints is a count, an address and a method, for a log in the combined format that nginx and Apache write. A few `GET`s are somebody reading, and you can leave them alone. A pile of `POST`s is somebody trying passwords or filling in forms, so put the [1 day file](https://docs.vpndetection.io/database/pubproxy-ip/pubproxy-ip-1d?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=pubproxy-ip-14d) at that door.
 
-The MMDB holds the same rows, a record per address.
+If nothing matches, check the first column of the log before you celebrate. Behind a load balancer it may hold [your own proxy's address](https://docs.vpndetection.io/get-started/visitor-address?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=pubproxy-ip-14d) on every line.
 
-Public Proxy IP comes in six windows, 1, 7, 14, 30, 60 and 90 days. A shorter one leaves out the addresses not seen lately.
+`num_proxies` says how many proxies send from an address. Above 20 it is usually a Tor node, so [your rule for Tor](https://docs.vpndetection.io/guides?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=pubproxy-ip-14d) fits it better than the one for a proxy.
 
 ## Fields
 

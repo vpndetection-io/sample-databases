@@ -20,7 +20,11 @@ Datacenter-hosted proxy IPs seen in the last 24 hours, with provider attribution
 
 ## Overview
 
-Datacenter-hosted proxy IPs seen in the last 24 hours, with provider attribution.
+Nobody lives at a datacenter address. A visitor who arrives from one of these rented a proxy to do it, so of all the proxy files this is the one you can refuse on with the clearest conscience. Do it early, before a request has cost you anything: [nginx](https://docs.vpndetection.io/integrations/nginx?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=dcproxy-ip-1d) and [Apache](https://docs.vpndetection.io/integrations/apache?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=dcproxy-ip-1d) can both look a visitor up in the MMDB before your application hears of them. Only at a login or a payment, where the visitor may be a customer of yours all the same, [ask or hold](https://docs.vpndetection.io/guides?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=dcproxy-ip-1d) instead.
+
+A single day leaves out less here than it does with home lines. About half of the addresses in the [90 day file](https://docs.vpndetection.io/database/dcproxy-ip/dcproxy-ip-90d?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=dcproxy-ip-1d) are in this one too, and nearly every address on one day's list is there again on the next. So a refusal on this file catches most of what is running now and seldom hits a server that has changed hands. [The longer windows](https://docs.vpndetection.io/database?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=dcproxy-ip-1d#which-window-to-take) are mostly for looking back.
+
+About half of these addresses are in [ISP Proxy IP](https://docs.vpndetection.io/database/ispproxy-ip/ispproxy-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=dcproxy-ip-1d) as well, where a server's address looks like a home provider's. If your rule for ISP proxies is to ask for more, check that file first, or this one will have refused them already.
 
 ## Fields
 

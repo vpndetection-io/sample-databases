@@ -20,7 +20,9 @@ Datacenter-hosted proxy IPs seen in the last 7 days, with provider attribution.
 
 ## Overview
 
-Datacenter-hosted proxy IPs seen in the last 7 days, with provider attribution.
+Take this file if your game server or mail server loads its blocklist at a weekly restart. Datacenter proxies stay where they are, so on the seventh day your copy still names nearly every one in use. A residential list of the same age would be missing more than a third.
+
+Replace the old list each time instead of adding to it. An address drops out of this file a week after a proxy service gives it up, and somebody rents that server next: a developer, or the company whose office VPN runs on it. A list that only grows goes on refusing them.
 
 ## Fields
 

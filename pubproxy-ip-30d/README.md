@@ -20,17 +20,17 @@ Addresses where public proxies listened or their traffic exited in the last 30 d
 
 ## Overview
 
-A public proxy is one anyone can connect through: an HTTP proxy, an HTTP proxy that also tunnels HTTPS connections, or a SOCKS4 or SOCKS5 proxy. Each row is one address seen at either end of a public proxy in the last 30 days: `exit` if a proxy's traffic left from it, `entry` if a proxy listens on it, or both.
+Look for your own addresses in here. A row with `entry` set to `true` in one of your ranges is a machine of yours that anyone on the internet can send traffic through, perhaps a forgotten test server or one that has been broken into. Everything done through it is done in your name.
 
-A request through a proxy arrives from the address its traffic leaves from, which is often not the one the proxy listens on, and one proxy can leave from several addresses over time. Each of them is an exit row of its own, so the file is a blocklist as it is.
+Put your ranges in a file, one CIDR a line, and search with `grepcidr` (`apt install grepcidr`):
 
-Use it to spot a signup, login or checkout that arrives through a proxy anyone can use rather than from the person's own connection.
+```bash
+gunzip -c pubproxy_ip_30d_v1.csv.gz | awk -F, '$3 == "true"' | grepcidr -f my-ranges.txt
+```
 
-`protocols` are those of the proxies at either end. `num_ports` counts the ports a proxy listens on at the address and `num_proxies` the proxies whose traffic left from it, so each is 0 on a row that is only the other end. `last_usable` is the last day a request through a proxy at the address was answered, empty when none was, and `last_seen` the last day the address was seen at all. An entry with `num_ports` 0 and no `protocols` ran a public proxy whose port isn't known.
+No output means that none of your addresses was seen open. When there is a row, `protocols` and `num_ports` tell you what to look for on the machine. Be careful if you split the line on commas, since `protocols` can hold several values in quotes, as in `"http,https"`.
 
-The MMDB holds the same rows, a record per address.
-
-Public Proxy IP comes in six windows, 1, 7, 14, 30, 60 and 90 days. A shorter one leaves out the addresses not seen lately.
+Run it every month. A machine that is only switched on now and then may be missing from a shorter list.
 
 ## Fields
 

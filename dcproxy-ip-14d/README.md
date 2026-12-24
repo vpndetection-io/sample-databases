@@ -20,7 +20,11 @@ Datacenter-hosted proxy IPs seen in the last 14 days, with provider attribution.
 
 ## Overview
 
-Datacenter-hosted proxy IPs seen in the last 14 days, with provider attribution.
+Take the accounts opened in the last two weeks, match their addresses here and group them by `provider`. Forty accounts through one service deserve to be looked at together, whatever the forty names say.
+
+A few large services hold much of this file, though, so some grouping is there by chance. Do the same count for accounts you know to be good. If one service accounts for as large a share of those, the forty are nothing special, while ten through a service that none of your customers use are worth a look.
+
+`first_seen` helps with the borderline ones. If we first saw the address as a proxy after the account was opened, nothing says it was one on the day.
 
 ## Fields
 

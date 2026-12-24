@@ -20,7 +20,31 @@ Datacenter-hosted proxy IPs seen in the last 90 days, with provider attribution.
 
 ## Overview
 
-Datacenter-hosted proxy IPs seen in the last 90 days, with provider attribution.
+A gate that can't call out still has to say the same as the parts of your product that ask the API. `is_dcproxy` covers the last 90 days, and so does this file.
+
+What separates the rows is their age. Someone else may have rented a server since, and of the addresses last seen over a month ago about one in five is in [Residential Proxy IP](https://docs.vpndetection.io/database/resproxy-ip/resproxy-ip-90d?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=dcproxy-ip-90d) too, where there may be a household behind it. So refuse on a recent sighting and ask about an old one:
+
+```js title="gate.js"
+// npm install mmdb-lib
+import { readFileSync } from 'node:fs';
+import { Reader } from 'mmdb-lib';
+
+const open = (file) => new Reader(readFileSync(file));
+const relays = open('relay_ip_v1.mmdb');
+const proxies = open('dcproxy_ip_90d_v1.mmdb');
+
+export function decide(ip) {
+  if (relays.get(ip)) return 'allow';
+  const proxy = proxies.get(ip);
+  if (!proxy) return 'allow';
+  const days = (Date.now() - Date.parse(proxy.last_seen)) / 86_400_000;
+  return days > 30 ? 'ask' : 'refuse';
+}
+```
+
+[Relay IP](https://docs.vpndetection.io/database/relay-ip/relay-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=dcproxy-ip-90d) is an Open file, and it comes first because some of Cloudflare WARP's addresses are in the proxy file too. People who use WARP aren't trying to hide from you.
+
+Both files are read once, when the program starts, so restart it after each download.
 
 ## Fields
 

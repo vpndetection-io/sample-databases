@@ -20,7 +20,17 @@ IP ranges belonging to hosting and cloud providers.
 
 ## Overview
 
-IP ranges belonging to hosting and cloud providers.
+Programs live at these addresses. A contact form filled in from one was probably filled in by a script, and that makes the file worth having at the door.
+
+It should be the last file you ask, because three kinds of visitor you may want are in it too:
+
+- **People on a relay**, who browse through a hosting company without knowing it. [Relay IP](https://docs.vpndetection.io/database/relay-ip/relay-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=hosting-ip) has them.
+- **Programs you asked for**: search crawlers, your payment provider's webhooks, the uptime service you pay for. [Bot IP](https://docs.vpndetection.io/database/bot-ip/bot-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=hosting-ip) has them, by name.
+- **People on a VPN**, since VPN services rent their servers here. If you'd rather ask them for a code than refuse them, check [VPN IP](https://docs.vpndetection.io/database/vpn-ip/vpn-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=hosting-ip) before this file.
+
+What is left is mostly what you came to stop. A range is listed for what it is, though, and not for anything done from it, so in most places [ask before you refuse](https://docs.vpndetection.io/guides?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=hosting-ip).
+
+An empty `provider` is common, and means only that we don't know whose servers these are. `confidence` says how sure we are that they are servers, named or not.
 
 ## Fields
 

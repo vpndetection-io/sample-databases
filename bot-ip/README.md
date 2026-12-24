@@ -20,7 +20,13 @@ IP ranges bots use, from search and AI crawlers to monitors, scanners and webhoo
 
 ## Overview
 
-For letting a verified crawler through bot rules by the operator that vouches for its address, keeping crawler, monitor and link checker traffic out of analytics and ad counts, and catching a client posing as a known bot.
+Anything can call itself Googlebot. This file goes by where a request comes from: whose bot uses the range, which bots by name (`agents`), and what they are for (`categories`). Several on one range are joined by `|`.
+
+Read `identity` before any of those. Only on a `verified` row does the operator stand behind the address. A `spoofed` row is an impostor's, and it carries the name it borrowed: `provider` says `google`, `agents` says `Googlebot`, and `confidence` can be `high`, because we're sure of the lie. A rule that lets Google in by name alone lets that one in too. `declared` is a bot whose word nobody can check. `undeclared` is a program that names no bot, so `provider`, `agents` and `categories` are empty.
+
+Use the file in two places. In front of your bot rules, with the `verified` rows of the categories you want, so that a real search crawler never meets those rules. And behind your numbers, with every row, so that crawlers, monitors and link checkers drop out of page views, sign-up counts and the ad clicks you pay for.
+
+To judge one request while it waits, user agent and address together, [ask the API](https://docs.vpndetection.io/guides/verify-crawlers?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=bot-ip).
 
 ## Fields
 

@@ -20,13 +20,7 @@ ISP proxy IPs, proxy servers on address space an ISP registers or announces: eve
 
 ## Overview
 
-For telling proxy traffic from a real end user when the address belongs to an internet service provider. An ISP proxy is a proxy server racked in a datacenter whose address an internet service provider registers or announces: most often a block the seller leases and an ISP routes for it, sometimes the seller's own network registered as an ISP. A check of who owns the network sees an ISP, not a host. Providers rent them one address at a time, dedicated or shared by a few customers.
-
-The file holds every address listed at least once in the last 90 days. `first_seen` is the first day an address was listed, kept while it stays listed, and `last_seen` the last. To keep only the addresses listed now, keep the rows whose `last_seen` is the newest day in the file. `confidence` is how certain the listing is: `high` when the address is surely an ISP proxy, `medium` when it likely is, and `low` when it may be, on evidence too weak to block it on alone.
-
-An address can be in this database and in [Datacenter Proxy IP](https://docs.vpndetection.io/database/dcproxy-ip/dcproxy-ip-90d?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ispproxy-ip) at once, when a provider sells the same space as both kinds. To give ISP proxies a softer outcome than datacenter proxies, check this database first.
-
-A row's `provider` is an empty string where the address isn't attributed to a provider yet, and below `high` confidence it names the likely one.
+This is the proxy that passes the usual test. It is a server in a datacenter, but its address is one that an internet provider registers or announces, so a rule that reads the network's type hears *an ISP* and lets it in. Sellers rent such addresses one at a time, to one customer or shared between a few, for work that has to look like one steady home user: buying up sneakers, for example, or running accounts that mustn't be linked to each other.
 
 ## Fields
 

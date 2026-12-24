@@ -20,17 +20,9 @@ Addresses where public proxies listened or their traffic exited in the last 7 da
 
 ## Overview
 
-A public proxy is one anyone can connect through: an HTTP proxy, an HTTP proxy that also tunnels HTTPS connections, or a SOCKS4 or SOCKS5 proxy. Each row is one address seen at either end of a public proxy in the last 7 days: `exit` if a proxy's traffic left from it, `entry` if a proxy listens on it, or both.
+Free proxies are unreliable. About one address in four in this file wasn't seen on its newest day, so a list of the day would have forgotten it and let it in when it came back. A week's list keeps it, and on a server that refuses on sight that is usually what you want.
 
-A request through a proxy arrives from the address its traffic leaves from, which is often not the one the proxy listens on, and one proxy can leave from several addresses over time. Each of them is an exit row of its own, so the file is a blocklist as it is.
-
-Use it to spot a signup, login or checkout that arrives through a proxy anyone can use rather than from the person's own connection.
-
-`protocols` are those of the proxies at either end. `num_ports` counts the ports a proxy listens on at the address and `num_proxies` the proxies whose traffic left from it, so each is 0 on a row that is only the other end. `last_usable` is the last day a request through a proxy at the address was answered, empty when none was, and `last_seen` the last day the address was seen at all. An entry with `num_ports` 0 and no `protocols` ran a public proxy whose port isn't known.
-
-The MMDB holds the same rows, a record per address.
-
-Public Proxy IP comes in six windows, 1, 7, 14, 30, 60 and 90 days. A shorter one leaves out the addresses not seen lately.
+A row doesn't have to be a working proxy now. It was open to anyone within the week, which is reason enough to be careful with whoever comes from it. If you want only those that worked, keep the rows that have a `last_usable`. The other columns are explained with [the 1 day file](https://docs.vpndetection.io/database/pubproxy-ip/pubproxy-ip-1d?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=pubproxy-ip-7d).
 
 ## Fields
 

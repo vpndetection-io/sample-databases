@@ -20,9 +20,11 @@ IP ranges of privacy relays, such as iCloud Private Relay, and of enterprise web
 
 ## Overview
 
-IP ranges of privacy relays, such as iCloud Private Relay, and of enterprise web gateways, such as Zscaler. A gateway carries a company's staff traffic at work, so a rule that blocks Relay IP blocks them too.
+Check this file first, and use it to say yes. In it are iPhone users on iCloud Private Relay, people who run Cloudflare WARP or Google's VPN, and staff whose company sends its web traffic through a gateway such as Zscaler. Most of the IPv4 addresses here are in Hosting IP as well, two in three of Apple's among them. A server that asks Hosting IP before it asks this file turns those people away.
 
-Free under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), like every Open database: credit VPNDetection with a link to [vpndetection.io](https://vpndetection.io/?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=relay-ip), and share what you build from it under the same license.
+`provider` says whose range it is, and that matters when you sell by country. iCloud Private Relay keeps a person in their own region. A company gateway shows where the gateway stands, and that can be a country the person has never been to. [Relay Provider](https://docs.vpndetection.io/database/relay-ip/relay-provider?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=relay-ip) tells you which of the two an ID is.
+
+It is an Open database, so the free plan downloads it too, and [the license](https://docs.vpndetection.io/database?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=relay-ip#free-to-use-or-licensed) asks for something only when you pass the data on.
 
 ## Fields
 

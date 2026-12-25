@@ -7,8 +7,8 @@ ISP proxy IPs, proxy servers on address space an ISP registers or announces: eve
 | ID | `ispproxy_ip_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 1,378,859 entries, 3.73 MB as CSV and 67.1 KB as MMDB, on 2026-12-18 |
-| This sample | 100 rows from the 2026-12-18 build |
+| Full database | 1,605,163 entries, 4.32 MB as CSV and 83.1 KB as MMDB, on 2026-12-25 |
+| This sample | 100 rows from the 2026-12-25 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://vpndetection.io/contact?purpose=evaluation&subject=ISP+Proxy+IP+Database+evaluation&products=ISP+Proxy+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ispproxy-ip) |
 | Docs | [docs.vpndetection.io/database/ispproxy-ip/ispproxy-ip](https://docs.vpndetection.io/database/ispproxy-ip/ispproxy-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ispproxy-ip) |
 
@@ -31,7 +31,7 @@ This is the proxy that passes the usual test. It is a server in a datacenter, bu
 | `ip` | `ipaddress` | IP address an ISP proxy service sells or runs on: a proxy server in a datacenter, on address space an internet service provider registers or announces. | `1.9.162.0` |
 | `provider` | `string` | ISP proxy provider's unique ID, which ispproxy_provider_v1 names, or an empty string where unattributed. Below high confidence it names the likely provider. | `floppydata` |
 | `first_seen` | `date` | First day this IP was listed as an ISP proxy address, carried over for as long as it stays listed. | `2026-12-03` |
-| `last_seen` | `date` | Last day this IP was listed as an ISP proxy address. The file holds every address listed in the last 90 days, so one earlier than the file's newest is no longer listed. | `2026-12-17` |
+| `last_seen` | `date` | Last day this IP was listed as an ISP proxy address. The file holds every address listed in the last 90 days, so one earlier than the file's newest is no longer listed. | `2026-12-24` |
 | `confidence` | `string` | How sure we are that the address is an ISP proxy. | `medium` |
 
 `confidence` is one of:
@@ -50,7 +50,7 @@ Each record is looked up by IP address and holds:
 | --- | --- | --- | --- |
 | `provider` | `string` | ISP proxy provider's unique ID, which ispproxy_provider_v1 names, or an empty string where unattributed. Below high confidence it names the likely provider. | `floppydata` |
 | `first_seen` | `date` | First day this IP was listed as an ISP proxy address, carried over for as long as it stays listed. | `2026-12-03` |
-| `last_seen` | `date` | Last day this IP was listed as an ISP proxy address. The file holds every address listed in the last 90 days, so one earlier than the file's newest is no longer listed. | `2026-12-17` |
+| `last_seen` | `date` | Last day this IP was listed as an ISP proxy address. The file holds every address listed in the last 90 days, so one earlier than the file's newest is no longer listed. | `2026-12-24` |
 | `confidence` | `string` | How sure we are that the address is an ISP proxy. | `medium` |
 
 ## The full database
